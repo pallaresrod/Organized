@@ -1,0 +1,12 @@
+*.log
+*.o
+*.out
+out
+libmy.a
+*.gc*
+.vscode
+maps
+solved
+organized
+unit_tests
+*.pdf
