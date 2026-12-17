@@ -81,6 +81,6 @@ Type `exit` to close the shell.
 └── lib/my/              # Personal C library (libmy) and libshell.a
 ```
 
-## Developers
+## Developer
 Project done by:
-- Ana Pallarés (@pallaresrod)
+- Ana Pallarés [(@pallaresrod)](https://github.com/pallaresrod)
