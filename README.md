@@ -80,3 +80,7 @@ Type `exit` to close the shell.
 ├── include/             # Headers (organized.h, shell.h, my.h)
 └── lib/my/              # Personal C library (libmy) and libshell.a
 ```
+
+## Developers
+Project done by:
+- Ana Pallarés (@pallaresrod)
